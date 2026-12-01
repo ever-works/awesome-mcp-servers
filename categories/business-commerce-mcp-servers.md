@@ -292,3 +292,4 @@
 - [Zoom MCP Integration](https://www.zoom.com/en/products/whats-new/) - MCP integration for Zoom enabling app developers to connect Zoom apps to remote MCP servers, build MCP-powered apps in AI Studio, and create custom agents that connect to third-party tools like Jira and Box. ([Read more](../details/zoom-mcp-integration.md)) `Zoom` `Video Conferencing` `Collaboration`
 
 [⬅ Back to the full list](../README.md) · 287 items · [Browse on the website](https://mcpserver.ever.works)
+- [The SEO Agent MCP](https://github.com/jeremy665/theseoagent-mcp) - Hosted OAuth 2.1 MCP server (`https://www.theseoagent.ai/mcp`) and MIT stdio CLI for technical SEO audits, live Google Search Console quick wins, real keyword volume, AI visibility checks, and confirmed CMS publishing.

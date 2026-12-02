@@ -7,7 +7,7 @@ A curated list of the best MCP Servers, featuring top solutions, libraries, tool
 This directory was built and is maintained using the [Ever Works](https://ever.works) Directory Builder platform.  
 The public-facing website is based on the open-source [Directory Website Template](https://github.com/ever-works/ever-works-website-template).
 
-> **4,243 items in 184 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [mcpserver.ever.works](https://mcpserver.ever.works).
+> **4,244 items in 184 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [mcpserver.ever.works](https://mcpserver.ever.works).
 
 ## 📑 Categories
 
@@ -146,7 +146,7 @@ The public-facing website is based on the open-source [Directory Website Templat
 - [Knowledge Management Memory](categories/knowledge-management-memory.md) (71)
 - [Knowledge Mcp Servers](categories/knowledge-mcp-servers.md) (4)
 - [Location Services](categories/location-services.md) (31)
-- [Marketing](categories/marketing.md) (34)
+- [Marketing](categories/marketing.md) (35)
 - [Marketing & Sales MCP Servers](categories/marketing-sales-mcp-servers.md) (7)
 - [MCP DevTools](categories/mcp-devtools.md) (5)
 - [MCP Server](categories/mcp-server.md) (1)

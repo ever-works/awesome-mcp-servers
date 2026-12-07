@@ -1,37 +1,24 @@
 # Mailcoach MCP Server
 
-**Website:** https://mcp.pipedream.com/app/mailcoach  
-**Category:** Business & Commerce – MCP Servers  
-**Tags:** newsletter, email-marketing, campaigns
+Official hosted MCP server for Mailcoach: read email lists, subscribers, campaigns, templates and campaign statistics, and optionally draft campaigns and templates and send test emails.
 
-## Overview
-Mailcoach MCP Server is an MCP (Model Context Protocol) server integration that connects MCP-compatible clients (such as AI/chat tools) with Mailcoach’s newsletter and email marketing platform. It allows workflows and automations built in MCP clients to interact with Mailcoach’s email delivery and list management capabilities.
+## Basic Info
+
+- **Name:** Mailcoach MCP Server
+- **Category:** Email Marketing
+- **Source URL:** https://www.mailcoach.app/docs/integrations/mcp-server/
+- **MCP Endpoint:** `https://mcp.mailcoach.app` (Streamable HTTP, OAuth)
+- **Self-hosted docs:** https://www.mailcoach.app/self-hosted/docs/v10/other/mcp-server/
+- **Tags:** `email-marketing`, `newsletter`, `campaigns`, `remote`, `oauth`
 
 ## Features
-- **MCP Server Integration**
-  - Exposes Mailcoach functionality through a standard MCP server endpoint.
-  - Designed to be added as a server in compatible chat or AI clients.
 
-- **Static MCP Endpoint**
-  - Single static URL for all clients:
-    - `https://mcp.pipedream.net/v2`
-  - The same URL works across different MCP-compatible applications.
+- Read access by default: email lists, subscribers, campaigns and their statistics, campaign templates and recent transactional mail log items.
+- Optional write access to create and update draft campaigns and templates and to send test emails.
+- No tool sends a campaign to a full audience, and results follow your existing Mailcoach permissions.
+- You choose which teams the assistant can access when you approve the connection.
 
-- **Client-Agnostic Setup**
-  - Can be added to multiple chat / MCP client applications.
-  - Authentication occurs when adding the server to your chosen application.
+## Setup
 
-- **Newsletter & Email Marketing Connectivity**
-  - Bridges MCP clients to Mailcoach’s newsletter workflows.
-  - Uses Mailcoach’s underlying email delivery and list management infrastructure (details not specified in source but implied by description and product scope).
-
-- **Configuration Documentation**
-  - Full configuration instructions available via the linked configuration page (on the Pipedream site).
-
-## Integration & Usage
-- Add `https://mcp.pipedream.net/v2` as an MCP server in your compatible client.
-- Authenticate within the client during server setup.
-- Use the Mailcoach MCP Server within workflows to connect newsletter-related actions to Mailcoach.
-
-## Pricing
-Pricing details are not provided in the available content.
+- Add `https://mcp.mailcoach.app` as a remote MCP server or custom connector and approve the OAuth prompt. Clients without remote HTTP support can use `npx -y mcp-remote https://mcp.mailcoach.app`.
+- Self-hosted Mailcoach installations run their own MCP server, described in the self-hosted documentation.

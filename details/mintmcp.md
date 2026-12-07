@@ -1,6 +1,6 @@
 ## Overview
 
-MintMCP centralizes MCP connections and provides essential security features.
+Mintive (formerly MintMCP) centralizes MCP connections and provides essential security features.
 
 ## Key Features
 

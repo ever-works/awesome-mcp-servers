@@ -13,5 +13,6 @@
 - [Manim MCP Server](https://github.com/abhiemj/manim-mcp-server) - A local MCP server that generates animations using Manim. ([Read more](../details/manim-mcp-server.md)) `Open Source` `Animations` `Manim`
 - [MeiGen AI Design MCP](https://github.com/jau123/MeiGen-AI-Design-MCP) - AI image generation & editing MCP server with 1,500+ curated prompt library, smart prompt enhancement, and multi-.. ([Read more](../details/meigen-ai-design-mcp.md)) `Open Source` `Ai Image Gen` `Prompt Library`
 - [Video Editing MCP](https://github.com/burningion/video-editing-mcp) - Add, Analyze, Search, and Generate Video Edits from your Video Jungle Collection. ([Read more](../details/video-editing-mcp.md)) `Video Editing` `Analysis` `Generation`
+- [Mint Modeler MCP](https://mcp.mint.gg/docs) - Remote Streamable HTTP MCP server (`https://mcp.mint.gg/mcp`) for searching 8,573+ free CC0 1.0 GLB 3D models and generating/revising PBR 3D assets.
 
 [⬅ Back to the full list](../README.md) · 10 items · [Browse on the website](https://mcpserver.ever.works)

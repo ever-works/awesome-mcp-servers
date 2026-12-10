@@ -52,3 +52,5 @@
 - [YouTube AI MCP Server](https://github.com/IA-PROGRAMMING/youtube-mcp-server) - An AI-powered YouTube solution that enables users to search for videos, retrieve detailed transcripts, and perform semantic searches over video content without relying on the official YouTube API, using vector database integration for streamlined content discovery. ([Read more](../details/youtube-ai-mcp-server.md)) `Semantic Search` `Vector Database` `Transcripts`
 
 [⬅ Back to the full list](../README.md) · 47 items · [Browse on the website](https://mcpserver.ever.works)
+
+- [Library of Alexandria MCP](https://github.com/ltvspot/library-of-alexandria-mcp) - Public MCP server at https://mcp.libraryofalexandria.com/mcp to search 200,000+ classics in 25 languages and fetch metadata and free EPUB and PDF links. `Search` `Books` `API`

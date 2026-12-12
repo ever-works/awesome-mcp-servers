@@ -27,3 +27,4 @@
 - [Slack MCP Server](https://api.slack.com/mcp) - Slack MCP Server for capturing real-time conversation threads, metadata, and workflows accessible to LLMs. Used in enterprise bots for enhanced in-channel responses. ([Read more](../details/slack-mcp-server.md)) `Enterprise` `Cloud` `Chat`
 
 [⬅ Back to the full list](../README.md) · 22 items · [Browse on the website](https://mcpserver.ever.works)
+- [MCPMails](https://github.com/FlicLabs/mcpmails-mcp) - Remote Streamable HTTP MCP server (`https://mcpmails.com/mcp`) for real physical USPS mail (photo postcards, First-Class letters, Certified Mail with Electronic Return Receipt, checks, EDDM) and custom-domain agent email with Stripe or HTTP x402 Base USDC settlement.

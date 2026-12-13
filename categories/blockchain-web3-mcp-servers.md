@@ -9,3 +9,5 @@
 - [Blockchain MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/blockchain-mcp) - Tatum-powered MCP server for multi-chain Ethereum RPC access, Bitcoin/Solana support, wallet ops, tx signing across 100+ blockchains. Ideal for DeFi bots, NFT minting; unifies APIs unlike chain-specific MCPs. ([Read more](../details/blockchain-mcp.md)) `Blockchain` `Crypto` `Web3` `Multi Chain` `Tatum`
 
 [⬅ Back to the full list](../README.md) · 4 items · [Browse on the website](https://mcpserver.ever.works)
+- **[Holosol x402 SuperRPC](https://github.com/staccDOTsol/holosol-iaas)** - Hosted Streamable HTTP MCP server (`https://holosol.xyz/mcp`, Official MCP Registry `xyz.holosol/superrpc`) for pay-per-call x402 v2 RPC across Solana and 13 EVM chains with Zero-SDK `/x402/claim` and zero API keys.
+- **[FTL Solana 37-DEX x402 Composer](https://github.com/staccDOTsol/ftl)** - Hosted Streamable HTTP MCP server (`https://ftl.holosol.xyz/mcp`, Official MCP Registry `xyz.holosol/ftl-composer`) exposing 67 pay-per-call x402 v2 Solana LP, 37-DEX firehose, and atomic `lp-zap` Composer tools.

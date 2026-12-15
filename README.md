@@ -388,6 +388,7 @@ The public-facing website is based on the open-source [Directory Website Templat
 - [campertunity/mcp-server](https://github.com/campertunity/mcp-server) - Search campgrounds worldwide on campertunity, check availability, provide booking links. Featured item. ([Read more](/details/campertunity-mcp-server.md)) `Camping` `Booking`
 - [gitea/gitea-mcp](https://github.com/gitea/gitea-mcp) - Interact with Gitea instances via MCP. Featured item. ([Read more](/details/gitea-gitea-mcp.md)) `Gitea` `Self Hosted` `Multi Platform`
 - [Firecrawl MCP Server](https://github.com/mendableai/firecrawl) - Firecrawl MCP server turns websites into clean, LLM-ready data by scraping URLs into markdown or structured JSON, crawling sites, searching the web, extracting structured data, and providing browser interaction tools. It offers 13+ tools including scraping, crawling, mapping, extraction, agent-based research, and persistent browser sessions for multi-step automation. Widely used for web research, competitor audits, and data gathering directly in AI coding environments. ([Read more](/details/firecrawl-mcp-server.md)) `Web Scraping` `Content Extraction` `Browser Automation`
+- [Forbidden Peach](https://forbiddenpeach.adamland.net/mcp) - Free AI story videos.
 
 
 ## 🍺 Contribute

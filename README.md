@@ -390,6 +390,8 @@ The public-facing website is based on the open-source [Directory Website Templat
 - [Firecrawl MCP Server](https://github.com/mendableai/firecrawl) - Firecrawl MCP server turns websites into clean, LLM-ready data by scraping URLs into markdown or structured JSON, crawling sites, searching the web, extracting structured data, and providing browser interaction tools. It offers 13+ tools including scraping, crawling, mapping, extraction, agent-based research, and persistent browser sessions for multi-step automation. Widely used for web research, competitor audits, and data gathering directly in AI coding environments. ([Read more](/details/firecrawl-mcp-server.md)) `Web Scraping` `Content Extraction` `Browser Automation`
 
 
+- [VN Seller ND 117 & Technical SEO AI Auditor](https://github.com/thanvantuan/llms-txt-seo-auditor) - Stateless remote Streamable HTTP MCP server (`https://radar-day-gia.radardaygia.workers.dev/mcp`) and zero-dependency Node.js CLI for 10-point SEO/`llms.txt` audits, marketplace CSV margin reconciliation, and e-invoice XML summaries. `SEO` `E-Commerce` `Cloudflare Workers` `CLI`
+
 ## 🍺 Contribute
 
 -   Please give us :star: on Github, it **helps**!

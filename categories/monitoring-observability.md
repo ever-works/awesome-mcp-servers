@@ -9,5 +9,6 @@
 - [Sentry MCP Server](https://sentry.io) - Connects AI to Sentry for fetching error contexts, stack traces, breadcrumbs, events, and performance data to enable accurate debugging suggestions. ([Read more](../details/sentry-mcp-server.md)) `Error Tracking` `Debugging` `Observability`
 - [SigNoz](https://signoz.io) - SigNoz is an open-source observability platform native to OpenTelemetry with logs, traces and metrics in a single application. An open-source alternative to DataDog, NewRelic, etc. Open source Application Performance Monitoring (APM) & Observability tool. ([Read more](../details/signoz.md)) `Opentelemetry` `Apm` `Logs` `Traces` `Metrics` `Open Source`
 - [Swarmia MCP](https://github.com/mattjegan/swarmia-mcp) - Read-only MCP server for gathering metrics from Swarmia for quick reporting. Supports Python on macOS and Linux. ([Read more](../details/swarmia-mcp.md)) `Metrics` `Reporting` `Python`
+- [StayedLive](https://stayedlive.com/mcp) - Hosted remote Streamable HTTP MCP server (`https://stayedlive.com/mcp`, OAuth 2.1 + PKCE). 24/7 website, competitor change, restock, and backlink takedown monitor. [Repo](https://github.com/IRL-MCPs/stayed-live-mcp) · [Docs](https://stayedlive.com/connect) `Website Monitoring` `Alerts` `Remote` `OAuth`
 
 [⬅ Back to the full list](../README.md) · 6 items · [Browse on the website](https://mcpserver.ever.works)

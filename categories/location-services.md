@@ -34,5 +34,6 @@
 - [Weather-MCP-ClaudeDesktop](https://github.com/SaintDoresh/Weather-MCP-ClaudeDesktop) - MCP tool for real-time weather, forecasts, historical data using OpenWeatherMap API. ([Read more](../details/weather-mcp-claudedesktop.md)) `Weather` `Python` `Cloud`
 - [weekly-weather-mcp](https://github.com/rossshannon/Weekly-Weather-mcp) - Weekly Weather MCP server returning 7 days of detailed forecasts worldwide. ([Read more](../details/weekly-weather-mcp.md)) `Weather` `Python` `Cloud`
 - [Zornade MCP](https://github.com/zornade/zornade-mcp) - Italian cadastral, geospatial and real-estate data for AI agents: geocoding, parcel profiles with risk, solar potential and valuations, parcel lookup and administrative lists. ([Read more](../details/zornade-mcp.md)) `Geospatial` `Real Estate` `Geocoding` `Remote`
+- [stjmelliott/strong-tower-freight-mcp](https://github.com/stjmelliott/strong-tower-freight-mcp) - Open zero-auth remote Freight MCP server (`https://strongtoweronline.com/mcp`) and REST API ([strongtoweronline.com/api](https://strongtoweronline.com/api)) by [Strong Tower Consulting](https://strongtoweronline.com/) for USDOT/MC carrier vetting, ANSI X12 EDI validation, U.S. EIA diesel FSC, FMCSA state census, and 12-factor Freight AI governance.
 
 [⬅ Back to the full list](../README.md) · 31 items · [Browse on the website](https://mcpserver.ever.works)

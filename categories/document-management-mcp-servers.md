@@ -31,5 +31,6 @@
 - [PandaDoc](https://www.pandadoc.com) - MCP server enabling AI development tools to connect to PandaDoc's platform and leverage AI-powered document, quote, and proposal integrations. ([Read more](../details/pandadoc.md)) `Documents` `Proposals` `Contracts`
 - [Signbee MCP Server](https://github.com/signbee/mcp) - Official Signb.ee MCP server that lets AI agents send Markdown or PDF documents for two-party e-signing with SHA-256 audit trails, OTP verification and webhooks. ([Read more](../details/signbee-mcp-server.md)) `E Signature` `Pdf` `Legal` `Webhooks`
 - [slite-mcp](https://github.com/slite-app/slite-mcp) - Model Context Protocol server for Slite integration. Enables searching and retrieving notes, browsing note hierarchies, and accessing content from Slite workspaces through AI agents. ([Read more](../details/slite-mcp.md)) `Documentation` `Notes` `Workspace`
+- [ShareMyReport](https://sharemyreport.com/mcp) - Hosted remote Streamable HTTP MCP server (`https://sharemyreport.com/mcp`, OAuth 2.1 + PKCE). Turn HTML reports, proposals, and styled Markdown documents into live tracked web pages. [Repo](https://github.com/IRL-MCPs/share-my-report-mcp) · [Docs](https://sharemyreport.com/connect) `Reports` `Publishing` `Remote` `OAuth`
 
 [⬅ Back to the full list](../README.md) · 28 items · [Browse on the website](https://mcpserver.ever.works)

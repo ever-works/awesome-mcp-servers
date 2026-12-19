@@ -5,5 +5,7 @@
 
 - [HubSpot CRM MCP Server](https://developers.hubspot.com/mcp) - Official HubSpot MCP server in public beta providing AI assistants with secure access to HubSpot CRM data. Supports read-only access to contacts, companies, deals, tickets, products, orders, and other CRM objects through natural conversation. ([Read more](../details/hubspot-crm-mcp-server.md)) `Crm` `Marketing` `Sales` `Ecommerce` `Saas Integration`
 - [Shopify MCP Server](https://apigene.ai/mcp/official/shopify) - Manage Shopify stores, products, orders, and inventory through AI agents. Flexible for e-commerce tasks like inventory and order management. ([Read more](../details/shopify-mcp-server.md)) `E Commerce` `Storefront` `Inventory` `Ecommerce` `Saas Integration`
+- [FloristDrop](https://floristdrop.com/mcp) - Hosted remote Streamable HTTP MCP server (`https://floristdrop.com/mcp`, OAuth 2.1 + PKCE). Same-day local flower delivery arranged directly with top-rated neighborhood florists. [Repo](https://github.com/IRL-MCPs/florist-drop-mcp) · [Docs](https://floristdrop.com/connect) `Flowers` `Delivery` `Remote` `OAuth`
+- [PrintDropHQ](https://printdrophq.com/mcp) - Hosted remote Streamable HTTP MCP server (`https://printdrophq.com/mcp`, OAuth 2.1 + PKCE). Preflight, print, and ship menus, flyers, posters, stickers, business cards, and booklets. [Repo](https://github.com/IRL-MCPs/print-drop-mcp) · [Docs](https://printdrophq.com/connect) `Printing` `Fulfillment` `Remote` `OAuth`
 
 [⬅ Back to the full list](../README.md) · 2 items · [Browse on the website](https://mcpserver.ever.works)

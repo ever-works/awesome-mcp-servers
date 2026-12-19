@@ -5,5 +5,6 @@
 
 - [CorpusIQ](https://www.corpusiq.io/) - Remote MCP server for business data: 40+ read-only connectors (Stripe, GA4, Shopify, QuickBooks, HubSpot, Google Ads) that answer revenue, customer and analytics questions with source-cited figures. ([Read more](../details/corpusiq.md)) `Analytics` `Business Intelligence` `Stripe` `Shopify` `Read Only` `Oauth` `Remote`
 - [Smartsheet Healthcare Analytics MCP Server](https://github.com/terilios/smartsheet-server) - MCP server providing healthcare analytics capabilities for Smartsheet, including clinical note summarization, patient feedback analysis, and research impact assessment. ([Read more](../details/smartsheet-healthcare-analytics-mcp-server.md)) `Healthcare Analytics` `Clinical Data` `Smartsheet`
+- [traxy](https://github.com/traxy-ai/traxy-plugin) - AI GTM engine and remote MCP server (`https://api.traxy.ai/api/v1/mcp`) for B2B lead discovery, buying-signal tracking, and LinkedIn/email outbound drafting.
 
 [⬅ Back to the full list](../README.md) · 2 items · [Browse on the website](https://mcpserver.ever.works)

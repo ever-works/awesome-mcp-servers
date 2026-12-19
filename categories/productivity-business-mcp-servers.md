@@ -5,5 +5,6 @@
 
 - [Adobe Commerce MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/adobe-commerce-mcp) - MCP server for Adobe Commerce (Magento) GraphQL API, providing CRM/ERP-like functions for e-commerce management including orders, products, customers for AI agent automation. ([Read more](../details/adobe-commerce-mcp.md)) `Crm` `ERP` `Automation`
 - [1CRM MCP Server](https://mcp.pipedream.com/app/_1crm) - MCP server providing CRM/ERP functions for 1CRM, enabling AI agents to access customer data, manage workflows, and automate sales processes via natural language interactions. ([Read more](../details/1crm-mcp-server.md)) `Crm` `ERP` `Automation`
+- [Hire Overseas](https://api.hireoverseas.com/mcp) - Keyless hosted remote Streamable HTTP MCP server (`https://api.hireoverseas.com/mcp`) to search 78,000+ vetted remote professionals across the Philippines, Latin America, and Africa, benchmark salaries, calculate savings, and request introductions. [Repo](https://github.com/Hire-Overseas/hire-overseas-mcp) `Recruiting` `Hiring` `Remote` `Free`
 
 [⬅ Back to the full list](../README.md) · 2 items · [Browse on the website](https://mcpserver.ever.works)

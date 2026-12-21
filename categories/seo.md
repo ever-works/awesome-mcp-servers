@@ -17,3 +17,4 @@
 - [The SEO Agent MCP](https://github.com/jeremy665/theseoagent-mcp) - MCP server for The SEO Agent: keyword research with measured search volume, technical SEO audits, Google Search Console and GA4 data, AI visibility checks, content briefs and confirmed publishing to WordPress, Webflow, Shopify and other CMSs. ([Read more](../details/the-seo-agent-mcp.md)) `Seo` `Keyword Research` `Content` `Publishing` `Oauth` `Remote`
 
 [⬅ Back to the full list](../README.md) · 12 items · [Browse on the website](https://mcpserver.ever.works)
+- [SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp) - Free open-source (MIT) GEO/SEO technical audit MCP server: locally check robots.txt across 16 AI crawlers, llms.txt, XML sitemaps, and SSR meta/JSON-LD/page structure with zero API key, plus optional SupaSEO cloud GEO tools.

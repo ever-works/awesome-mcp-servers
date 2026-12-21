@@ -17,3 +17,4 @@
 - [The SEO Agent MCP](https://github.com/jeremy665/theseoagent-mcp) - MCP server for The SEO Agent: keyword research with measured search volume, technical SEO audits, Google Search Console and GA4 data, AI visibility checks, content briefs and confirmed publishing to WordPress, Webflow, Shopify and other CMSs. ([Read more](../details/the-seo-agent-mcp.md)) `Seo` `Keyword Research` `Content` `Publishing` `Oauth` `Remote`
 
 [⬅ Back to the full list](../README.md) · 12 items · [Browse on the website](https://mcpserver.ever.works)
+- [SpideyData MCP Server](https://github.com/spideydata/spideydata-mcp) - Hosted remote MCP server (Streamable HTTP, API-key auth) that gives AI agents live SERP and keyword research, SEO and traffic intelligence, web fetching and crawling, Reddit, YouTube and Google Maps data through two tools, find_capabilities and call_capability, covering 111 API capabilities. Free monthly Credits; API key required.

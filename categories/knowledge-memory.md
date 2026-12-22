@@ -3,6 +3,7 @@
 
 [⬅ Back to the full list](../README.md) · 3 items · [Browse on the website](https://mcpserver.ever.works)
 
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) - Open-source (Apache-2.0) self-hosted context plane and MCP memory server for coding agents backed by ClickHouse, linking shared memory to indexed code symbols with automatic staleness detection. `Self-Hosted` `Memory`
 - [Cognee](https://github.com/topoteretes/cognee) - Memory for AI Agents in 5 lines of code as a knowledge & memory MCP server in local Python environments. ([Read more](../details/cognee.md)) `Local` `Python`
 - [MCP Obsidian](https://github.com/MarkusPfundstein/mcp-obsidian) - Connects AI assistant to personal Obsidian notebooks for knowledge & memory in local Python environments. ([Read more](../details/mcp-obsidian.md)) `Local` `Python`
 - [ValorBrain](https://valorbrain.com.br/) - Shared memory for teams of AI agents: dated facts, decisions and handoffs over a hosted MCP server (Streamable HTTP, OAuth 2.1). `Memory` `Persistence`

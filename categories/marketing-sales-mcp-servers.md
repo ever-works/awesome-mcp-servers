@@ -14,3 +14,4 @@
 - [tiktok-ads-mcp-server](https://github.com/AdsMCP/tiktok-ads-mcp-server) - MCP server for TikTok Ads API, enabling AI to manage campaigns, analyze metrics, handle audiences and creatives with OAuth. ([Read more](../details/tiktok-ads-mcp-server.md)) `Tiktok Ads` `Python` `Cloud`
 
 [⬅ Back to the full list](../README.md) · 9 items · [Browse on the website](https://mcpserver.ever.works)
+- [SwipeHarbor](https://github.com/Media-Atlas-Team/swipeharbor-mcp) - Hosted Streamable HTTP MCP server (v1.5.0, 13 tools) for 13-network ad intelligence, market & funnel trends, HTTP-verified redirect chains, and spoken Rumble video ad transcripts across AppLovin/Axon, Meta, NewsBreak, Outbrain/Teads, Taboola, MGID, YouTube, and Rumble. `Marketing` `Ad Spy` `Funnel Analysis` `Remote`

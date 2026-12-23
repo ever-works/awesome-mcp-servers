@@ -3,7 +3,8 @@
 
 [⬅ Back to the full list](../README.md) · 24 items · [Browse on the website](https://mcpserver.ever.works)
 
-- [Agent Cards](https://github.com/tiny-agent-company/mcp) - MCP server for AgentCard: AI agents create and spend prepaid virtual Visa cards with fixed budgets and handle 402 Payment Required responses. ([Read more](../details/agent-cards.md)) `Payments` `Ai Agents` `Fintech`
+- [Agent Cards](https://github.com/tiny-agent-company/mcp) - MCP server for AgentCard: AI agents create and spend prepaid virtual Visa cards with fixed budgets and handle 402 Payment Required responses. - [Craft Podium MCP Tools](https://github.com/signmark/craftpodium-mcp) - Twelve deterministic, local-only MCP tools for B2B finance and developer workflows (invoice line auditing, IBAN/EU VAT/INN validation, VAT & margin math, EPC SEPA/GOST payment QR payloads, NDA/invoice generation, CSV diff, JSON-to-TypeScript, cron, UTM, WCAG contrast). Zero outbound calls, no API key required (`npx -y craftpodium-mcp`).
+- ([Read more](../details/agent-cards.md)) `Payments` `Ai Agents` `Fintech`
 - [Alchemy MCP Server](https://github.com/alchemyplatform/alchemy-mcp-server) - Allow AI agents to interact with Alchemy's blockchain APIs via MCP. ([Read more](../details/alchemy-mcp-server.md)) `Open Source` `Blockchain` `Api`
 - [Alpha Vantage MCP](https://github.com/berlinbra/alpha-vantage-mcp) - Alpha Vantage API integration for stock and crypto information via MCP. ([Read more](../details/alpha-vantage-mcp.md)) `Open Source` `Stocks` `Crypto`
 - [Armor Crypto MCP](https://github.com/armorwallet/armor-crypto-mcp) - MCP to interface with multiple blockchains, staking, DeFi, swap, bridging, wallet management, DCA, Limit Orders. ([Read more](../details/armor-crypto-mcp.md)) `Open Source` `Blockchain` `Defi`

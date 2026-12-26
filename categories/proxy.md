@@ -6,5 +6,6 @@
 - [1001Proxy](https://mcpservers.org/) - Proxy MCP Server for AI Agents to buy and manage proxies using natural language with Claude, OpenAI Cursor, etc. ([Read more](../details/1001proxy.md)) `Proxy` `Ai Agents`
 - [1001Proxy - Proxy MCP Server for AI Agents](https://mcpservers.org/) - Use Claude, OpenAI Cursor, and any MCP-compatible AI agent to buy and manage proxies using natural language. No custom integrations needed - simply connect your client to the server and start chatting. ([Read more](../details/1001proxy-proxy-mcp-server-for-ai-agents.md)) `Proxy` `Ai Agents`
 - [1001Proxy MCP Server](https://1001proxy.com/) - Proxy MCP server for AI agents to buy and manage proxies using natural language with Claude, OpenAI Cursor, and MCP-compatible clients. ([Read more](../details/1001proxy-mcp-server.md)) `Proxy` `Ai Agents` `Natural Language`
+- [HProxy MCP](https://github.com/hproxy-com/hproxy-mcp) - Hosted Streamable HTTP MCP server at https://mcp.hproxy.com/mcp with three free tools that need no key: a live free proxy list, a live proxy checker and an IP lookup. `Proxy` `Ai Agents`
 
 [⬅ Back to the full list](../README.md) · 3 items · [Browse on the website](https://mcpserver.ever.works)

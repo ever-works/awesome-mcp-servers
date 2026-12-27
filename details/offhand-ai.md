@@ -22,17 +22,3 @@ Offhand, made by Offhand AI, lets AI agents work like a team: connect Claude, Ch
 
 Free.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-

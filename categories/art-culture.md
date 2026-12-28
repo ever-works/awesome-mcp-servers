@@ -12,6 +12,7 @@
 - [Isaac Sim MCP](https://github.com/omni-mcp/isaac-sim-mcp) - A MCP Server and an extension enables natural language control of NVIDIA Isaac Sim, Lab, OpenUSD and etc. ([Read more](../details/isaac-sim-mcp.md)) `Open Source` `Nvidia` `Simulation`
 - [Manim MCP Server](https://github.com/abhiemj/manim-mcp-server) - A local MCP server that generates animations using Manim. ([Read more](../details/manim-mcp-server.md)) `Open Source` `Animations` `Manim`
 - [MeiGen AI Design MCP](https://github.com/jau123/MeiGen-AI-Design-MCP) - AI image generation & editing MCP server with 1,500+ curated prompt library, smart prompt enhancement, and multi-.. ([Read more](../details/meigen-ai-design-mcp.md)) `Open Source` `Ai Image Gen` `Prompt Library`
+- [Orvado MCP Server](https://github.com/SwiftAdviser/orvado-mcp-server) - Official MCP server for Orvado AI Gateway: generate AI videos (Kling 4.0, MAGI-2, Seedance 2.6, Runway Gen-4.5), images (GPT Image 2.6, Nano Banana 3), and query live USD pricing via stdio or Streamable HTTP/SSE. `Open Source` `Video Generation` `Image Generation`
 - [Video Editing MCP](https://github.com/burningion/video-editing-mcp) - Add, Analyze, Search, and Generate Video Edits from your Video Jungle Collection. ([Read more](../details/video-editing-mcp.md)) `Video Editing` `Analysis` `Generation`
 
 [⬅ Back to the full list](../README.md) · 10 items · [Browse on the website](https://mcpserver.ever.works)

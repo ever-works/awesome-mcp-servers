@@ -17,3 +17,4 @@
 - [The SEO Agent MCP](https://github.com/jeremy665/theseoagent-mcp) - MCP server for The SEO Agent: keyword research with measured search volume, technical SEO audits, Google Search Console and GA4 data, AI visibility checks, content briefs and confirmed publishing to WordPress, Webflow, Shopify and other CMSs. ([Read more](../details/the-seo-agent-mcp.md)) `Seo` `Keyword Research` `Content` `Publishing` `Oauth` `Remote`
 
 [⬅ Back to the full list](../README.md) · 12 items · [Browse on the website](https://mcpserver.ever.works)
+- [Plinda](https://github.com/plindacom/plinda-mcp) - AI Visibility (GEO/AEO) monitoring across 9 AI engines (ChatGPT, Claude, Gemini, Perplexity, Copilot, Grok, Meta AI, Google AI Overviews, Google AI Mode). Remote Streamable HTTP MCP server (`https://app.plinda.com/mcp`) with 59 tools, OAuth 2.0/2.1 + DCR + PKCE S256, and 3 open-source skills.

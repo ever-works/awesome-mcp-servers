@@ -15,3 +15,5 @@
 - [Video Editing MCP](https://github.com/burningion/video-editing-mcp) - Add, Analyze, Search, and Generate Video Edits from your Video Jungle Collection. ([Read more](../details/video-editing-mcp.md)) `Video Editing` `Analysis` `Generation`
 
 [⬅ Back to the full list](../README.md) · 10 items · [Browse on the website](https://mcpserver.ever.works)
+
+- [tengbot/claude-motion-mcp](https://github.com/tengbot/claude-motion-mcp) — Zero-auth remote MCP server ([docs](https://nene.video/claude-motion)) for planning 60fps code-rendered motion graphics storyboards and HTML/CSS/JS snippets.

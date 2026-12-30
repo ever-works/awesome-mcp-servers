@@ -32,7 +32,7 @@ The public-facing website is based on the open-source [Directory Website Templat
 - [Media Processing MCP Servers](categories/media-processing-mcp-servers.md) (79)
 - [Repository Code Analysis MCP Servers](categories/repository-code-analysis-mcp-servers.md) (33)
 - [Workflow Automation Mcp Servers](categories/workflow-automation-mcp-servers.md) (38)
-- [AI Agent & Orchestration MCP Servers](categories/ai-agent-orchestration-mcp-servers.md) (2)
+- [AI Agent & Orchestration MCP Servers](categories/ai-agent-orchestration-mcp-servers.md) (3)
 - [API Integration & Gateway MCP Servers](categories/api-integration-gateway-mcp-servers.md) (7)
 - [Content Extraction & Summarization MCP Servers](categories/content-extraction-summarization-mcp-servers.md) (43)
 - [Data Visualization](categories/data-visualization.md) (13)

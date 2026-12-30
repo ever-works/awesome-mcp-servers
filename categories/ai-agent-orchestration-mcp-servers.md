@@ -7,3 +7,4 @@
 - [Strands Agents MCP Server](https://github.com/strands-agents/mcp-server) - MCP server for building long-running multi-agent systems with persistent state, tool calling, and async orchestration. Supports context messaging and task delegation across sessions. Ideal for agent workflows in enterprise automation; MCP-native vs LangChain for reliable execution. ([Read more](../details/strands-agents-mcp-server.md)) `Multi Agent` `Orchestration` `Agentic` `Long Running Tasks` `Aws`
 
 [⬅ Back to the full list](../README.md) · 2 items · [Browse on the website](https://mcpserver.ever.works)
+- [ChronoVM](https://github.com/apenugon/chronovm) - Bare-metal Linux 6.12 KVM microVM and Tier-0 WebAssembly sandbox Streamable HTTP MCP server (`https://chronovm.com/mcp`) for parallel AI coding swarms, with millisecond Merkle CoW state forking, host-side 3-way workspace merges (~50 ms), live CPU/RAM scaling, and `$0/hr` idle freeze.

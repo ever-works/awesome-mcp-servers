@@ -10,3 +10,4 @@
 - [shopware-mcp](https://github.com/dithom/shopware-mcp) - Automates bugfixing for Shopware plugins by leveraging LLMs to handle support tickets and plugin versions. ([Read more](../details/shopware-mcp.md)) `Shopware` `Bugfixing` `Automation`
 
 [⬅ Back to the full list](../README.md) · 5 items · [Browse on the website](https://mcpserver.ever.works)
+- [WareRushAI MCP](https://github.com/gastom1987-prog/WareRushAI-Public) - Official OAuth 2.1 Streamable HTTP MCP server (`com.warerushai/warerushai`) for 60+ European parcel carriers (GLS, DPD, Packeta, Foxpost, DHL, FedEx, UPS), `<200ms` multi-warehouse WMS, and 30+ webshop / 165 Mirakl marketplace order sync. `Ecommerce` `Logistics` `WMS` `OAuth 2.1`

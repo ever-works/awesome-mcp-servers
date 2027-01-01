@@ -10,3 +10,4 @@
 - [shopware-mcp](https://github.com/dithom/shopware-mcp) - Automates bugfixing for Shopware plugins by leveraging LLMs to handle support tickets and plugin versions. ([Read more](../details/shopware-mcp.md)) `Shopware` `Bugfixing` `Automation`
 
 [⬅ Back to the full list](../README.md) · 5 items · [Browse on the website](https://mcpserver.ever.works)
+- [iShine B2B Catalog MCP](https://github.com/WHONOTDESIGNIT/ishine-b2b-mcp) - Official MCP server for iShine (Shenzhen iShine Technology Co., Ltd.), an OEM/ODM maker of home-use IPL hair-removal and LED light-therapy devices. Exposes product specs, MOQ, order terms, return policy and per-model certification scope (FDA 510(k) K222537, CE, IEC 62471) to B2B buyers. 14 tools, free. Read-only lookups need no key; factory pricing and custom-project submissions need an iShine-issued key. Endpoint: `https://mcp.iplmanufacturer.com/mcp`. `B2B` `Manufacturing` `Commerce` `Sourcing`

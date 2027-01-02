@@ -8,3 +8,4 @@
 - [ValorBrain](https://valorbrain.com.br/) - Shared memory for teams of AI agents: dated facts, decisions and handoffs over a hosted MCP server (Streamable HTTP, OAuth 2.1). `Memory` `Persistence`
 
 [⬅ Back to the full list](../README.md) · 3 items · [Browse on the website](https://mcpserver.ever.works)
+- [Artificial Persona Local](https://github.com/Artificial-Persona/artificial-persona-local) - Open-source (MIT) local-first MCP persona server sharing isolated `AGENTS.md` instructions, `SKILL.md` skills, files, and private notes across Claude Code, Cursor, VS Code, and Codex.
